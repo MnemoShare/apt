@@ -1,13 +1,13 @@
 Package: mnemocli
-Version: 0.23.14
+Version: 0.23.15
 Architecture: amd64
 Maintainer: MnemoShare <support@mnemoshare.com>
 Installed-Size: 23980
-Filename: pool/main/mnemocli_0.23.14_linux_amd64.deb
+Filename: pool/main/mnemocli_0.23.15_linux_amd64.deb
 Size: 9592612
-MD5sum: ea58cdd85928d835e8ba9929ced8c088
-SHA1: 4dfd34912afb7f3706097a1071d59ca41dc51f5e
-SHA256: 1cf5bfdf91df25c67aacea9eac7935ce63bf09ad2c99df36da5de165bacfbc1f
+MD5sum: d1473505fc509c307c4f72d45298bdd6
+SHA1: b1be3d2d1f587623e83e7b8a3c31e6375f25b0f5
+SHA256: 3c79e5f300628649b767c0473ddbe6ce2da97e34f54158800a145364d0c4ae6f
 Priority: optional
 Homepage: https://github.com/mnemoshare/mnemoshare
 Description: MnemoShare CLI - HIPAA-compliant secure file transfer
